@@ -587,6 +587,32 @@ footer .logo .lgi{height:72px}footer .logo .lt{font-size:24px}
 .htr svg{width:17px;height:17px;flex:none;color:#fff;background:var(--or);border-radius:50%;padding:3px;box-sizing:border-box}
 .hero .hstats{margin-top:40px;padding-top:26px;border-top:1px solid rgba(255,255,255,.12)}
 @media(max-width:600px){.htr{flex-direction:column;gap:9px}.hero .hbtn .btn:first-child{padding-left:26px;padding-right:26px}}
+.tms .tsub{text-align:center;color:var(--mut);margin:14px auto 0;font-size:17px}
+.tkw{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px 12px;margin:30px auto 0;max-width:900px}
+.tkw span{font-family:var(--hd);letter-spacing:2px;text-transform:uppercase;font-size:14px;color:var(--mut);width:100%;text-align:center;margin-bottom:2px}
+.tkw b{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;color:#e6ecfa;padding:8px 14px;border:1px solid var(--steel2);background:rgba(255,255,255,.025)}
+.tkw svg{width:15px;height:15px;color:var(--or);flex:none}
+.tms .tm{position:static;max-width:1080px;min-height:0;margin:42px auto 0}
+.tgrid{display:grid;grid-template-columns:1.2fr 1fr;gap:20px}
+.tcol{display:grid;grid-template-rows:1fr 1fr;gap:20px}
+.tms .tm .tq{position:relative;inset:auto;opacity:1;transform:none;pointer-events:auto;display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--steel2);border-left:1px solid var(--steel2);padding:30px 32px 26px;background:linear-gradient(160deg,rgba(255,255,255,.05),rgba(255,255,255,.01) 70%);transition:border-color .35s var(--ease),transform .35s var(--ease)}
+.tms .tm .tq:hover{border-color:rgba(255,51,71,.55);transform:translateY(-3px)}
+.tms .tm .tq::before{content:"\201C";position:absolute;right:22px;top:-6px;font-family:var(--hd);font-size:130px;line-height:1;color:rgba(255,51,71,.2);font-weight:800}
+.tms .tm .tq.feat{border-top:2px solid var(--or);padding:42px 44px 34px}
+.tms .tm .tq.feat::before{font-size:190px;right:30px;top:-14px}
+.tms .tm .tq .st{color:#ffbf47;letter-spacing:4px;font-size:18px;margin-bottom:16px}
+.tms .tm .tq p{font-size:clamp(17px,1.35vw,19px);font-weight:500;line-height:1.65;color:#e9eefb;position:relative}
+.tms .tm .tq.feat p{font-size:clamp(20px,2vw,25px);line-height:1.6;color:#fff}
+.tms .tm .tq .who{margin-top:auto;padding-top:24px;gap:14px}
+.tms .tm .tq p+.who{border-top:0}
+.tms .tm .tq .who .av{width:50px;height:50px;font-size:20px;border-width:2px;box-shadow:0 0 18px rgba(255,45,69,.3)}
+.tms .tm .tq.feat .who .av{width:58px;height:58px;font-size:23px}
+.tms .tm .tq .who b{font-size:17px}
+.tms .tm .tq .who small{font-size:13.5px}
+.tcta{text-align:center;margin-top:34px}
+.tcta .btn{margin-top:0}
+@media(max-width:860px){.tgrid{grid-template-columns:1fr}.tcol{grid-template-rows:none}.tms .tm .tq.feat{padding:34px 26px 28px}.tms .tm .tq{padding:26px 24px 22px}}
+@media(max-width:560px){.tkw{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:24px}.tkw span{grid-column:1/-1;margin-bottom:4px}.tkw b{font-size:13.5px;padding:10px;justify-content:flex-start;gap:7px}}
 .acta{margin-top:44px;text-align:center}
 .acta p{color:var(--mut);margin:0 auto 22px;max-width:560px}
 .acta .cbtns{margin-top:0}
@@ -782,7 +808,10 @@ footer .logo .lgi{height:72px}footer .logo .lt{font-size:24px}
 <section class="sec tms"><div class="wrap">
   <span class="tag rv" style="justify-content:center;display:flex">Testimoni</span>
   <h2 class="h2 rv" style="text-align:center">Kata Mereka yang <em>Sudah Percaya</em></h2>
-  <div class="tm rv" id="tm"></div><div class="dots" id="dots"></div>
+  <p class="tsub rv">Ulasan asli dari pelanggan kami di Google.</p>
+  <div class="tkw rv"><span>Yang sering mereka sebut</span><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Las rapi &amp; kuat</b><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Sesuai kebutuhan</b><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Bergaransi</b><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Pelayanan mantap</b></div>
+  <div class="tm rv" id="tm"></div>
+  <div class="tcta rv"><a class="btn ghost" id="gmr" target="_blank" rel="noopener">Lihat bengkel kami di Google Maps</a></div>
 </div></section>
 <section class="sec area" id="area"><div class="wrap">
   <div class="hd"><span class="tag rv" style="justify-content:center;display:flex">Area Layanan</span></div>
@@ -1176,11 +1205,9 @@ const TM=[["Hasil pengerjaan lasnya rapi, sambungannya kuat, dan pengerjaannya c
 const AVC=[["#ff2d45","#7a0f1d"],["#2b6cb0","#12335c"],["#2f8f6b","#0f3d2d"]];
 const ini=n=>n.split(/\s+/).filter(Boolean).slice(0,2).map(w=>w[0].toUpperCase()).join("");
 const avt=(t,i)=>{const src=t[3]?(LOC[t[3]]||t[3]):"",I=ini(t[1]);return `<span class="av" style="background:linear-gradient(135deg,${AVC[i%3][0]},${AVC[i%3][1]})" aria-hidden="true">${src?`<img src="${src}" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('${I}'))">`:I}</span>`};
-$("#tm").innerHTML=TM.map((t,i)=>`<div class="tq${i?"":" on"}"><div class="st">★★★★★</div><p>${t[0]}</p><div class="who">${avt(t,i)}<div><b>${t[1]}</b><small>${t[2]}</small></div></div></div>`).join("");
-$("#dots").innerHTML=TM.map((_,i)=>`<i class="${i?"":"on"}"></i>`).join("");
-let ti=0;const tq=document.querySelectorAll(".tq"),dt=document.querySelectorAll(".dots i");
-const goT=i=>{ti=(i+TM.length)%TM.length;tq.forEach((e,k)=>e.classList.toggle("on",k===ti));dt.forEach((e,k)=>e.classList.toggle("on",k===ti))};
-dt.forEach((d,i)=>d.onclick=()=>{goT(i);clearInterval(tt);tt=setInterval(()=>goT(ti+1),5500)});let tt=setInterval(()=>goT(ti+1),5500);
+const card=(t,i,f)=>`<div class="tq on${f?" feat":""}"><div class="st" aria-label="Bintang 5">★★★★★</div><p>${t[0]}</p><div class="who">${avt(t,i)}<div><b>${t[1]}</b><small>${t[2]}</small></div></div></div>`;
+$("#tm").innerHTML='<div class="tgrid">'+card(TM[0],0,1)+'<div class="tcol">'+TM.slice(1).map((t,i)=>card(t,i+1,0)).join("")+'</div></div>';
+$("#gmr").href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(CFG.mapQuery);
 /* form -> WhatsApp */
 $("#qs").innerHTML=SV.map(s=>`<option>${s[0]}</option>`).join("");
 $("#qf").onsubmit=e=>{e.preventDefault();

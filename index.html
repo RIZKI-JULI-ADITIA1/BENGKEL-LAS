@@ -541,6 +541,52 @@ footer .logo .lgi{height:72px}footer .logo .lt{font-size:24px}
 .chip.core{border-color:var(--or);background:rgba(255,45,69,.08)}
 .chip:hover,.chip:focus-visible{background:var(--or);border-color:var(--or);color:#0a0e18;transform:translateY(-3px)}
 .chip:hover svg,.chip:focus-visible svg{color:#0a0e18}
+.apn{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:64px;align-items:center;max-width:1080px;margin:56px auto 0;text-align:left}
+.rdr{width:100%;max-width:470px;margin:0 auto}
+.rdr svg{display:block;width:100%;height:auto;overflow:visible}
+.rdr .rg{fill:none;stroke:var(--steel2);stroke-width:1}
+.rdr .r0{fill:rgba(255,51,71,.07);stroke:rgba(255,51,71,.5)}
+.rdr .r1{stroke-dasharray:2 7;stroke:#3a4770}
+.rdr .r2{stroke-dasharray:2 7;stroke:var(--steel2)}
+.rdr .pls{fill:none;stroke:var(--or);stroke-width:1;opacity:0;animation:rpl 3.6s ease-out infinite;transform-origin:220px 220px}
+@keyframes rpl{0%{opacity:.5;transform:scale(1)}100%{opacity:0;transform:scale(1.9)}}
+.rdr .lns line{stroke:var(--or);stroke-width:1;opacity:0;transition:opacity .35s var(--ease)}
+.rdr .lns line.on{opacity:.8}
+.rdr .nd .dt{fill:var(--or);transition:r .3s var(--ease),fill .3s}
+.rdr .nd.n .dt{fill:#0b1224;stroke:var(--mut);stroke-width:1.4}
+.rdr .nd .ha{fill:rgba(255,51,71,.0);transition:fill .3s}
+.rdr .nd.on .ha{fill:rgba(255,51,71,.22)}
+.rdr .nd.on .dt{fill:var(--or);stroke:var(--or)}
+.rdr.hot .nd:not(.on){opacity:.4}
+.rdr .nd{transition:opacity .3s}
+.rdr text{font-family:var(--hd);fill:#fff;text-transform:uppercase}
+.rdr .ct1{font-size:12px;letter-spacing:3px;fill:var(--or2);font-weight:600}
+.rdr .ct2{font-size:21px;letter-spacing:1.5px;font-weight:700}
+.rdr svg.hot .ct2{font-size:19px}
+.apl{display:flex;flex-direction:column;gap:38px}
+.apg h3{display:flex;align-items:center;gap:12px;font-family:var(--hd);font-size:26px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#fff;margin:0;line-height:1.1}
+.apg h3 .dt{width:11px;height:11px;border-radius:50%;background:var(--or);flex:none;box-shadow:0 0 0 5px rgba(255,51,71,.16)}
+.apg h3 .dt.o{background:#0b1224;border:1.5px solid var(--mut);box-shadow:none}
+.apg p{margin:8px 0 18px;font-size:15px;color:var(--mut)}
+.alist{display:grid;grid-template-columns:1fr 1fr;column-gap:36px;border-bottom:1px solid var(--steel)}
+.ar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0;border-top:1px solid var(--steel);font-family:var(--hd);font-size:20px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#e6ecfa;cursor:pointer;transition:color .3s var(--ease),padding-left .3s var(--ease)}
+.ar svg{width:17px;height:17px;flex:none;color:var(--or);opacity:0;transform:translateX(-8px);transition:opacity .3s var(--ease),transform .3s var(--ease)}
+.ar:hover,.ar:focus-visible{color:var(--or2);padding-left:8px;outline:none}
+.ar:hover svg,.ar:focus-visible svg{opacity:1;transform:none}
+@media(hover:none){.ar svg{opacity:.5;transform:none}}
+@media(max-width:900px){.apn{grid-template-columns:1fr;gap:44px;margin-top:40px}.rdr{max-width:340px}}
+@media(max-width:520px){.alist{grid-template-columns:1fr}.apg h3{font-size:23px}.ar{font-size:19px}}
+.hero h1{font-size:clamp(38px,4.9vw,76px);line-height:1.03}
+.hero .hc>*{max-width:min(700px,100%)}
+.hero h1{max-width:min(720px,100%)}
+.hero .hc p.sub{font-size:clamp(17px,1.35vw,20px);line-height:1.65;color:#cfd9ef;max-width:min(560px,100%);margin-top:22px}
+.hero .hbtn{margin-top:30px}
+.hero .hbtn .btn:first-child{padding-left:34px;padding-right:34px;box-shadow:0 10px 34px rgba(255,51,71,.35)}
+.htr{list-style:none;margin:26px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px 26px}
+.htr li{display:flex;align-items:center;gap:9px;font-size:15px;color:#dbe4f7;font-weight:500}
+.htr svg{width:17px;height:17px;flex:none;color:#fff;background:var(--or);border-radius:50%;padding:3px;box-sizing:border-box}
+.hero .hstats{margin-top:40px;padding-top:26px;border-top:1px solid rgba(255,255,255,.12)}
+@media(max-width:600px){.htr{flex-direction:column;gap:9px}.hero .hbtn .btn:first-child{padding-left:26px;padding-right:26px}}
 .acta{margin-top:44px;text-align:center}
 .acta p{color:var(--mut);margin:0 auto 22px;max-width:560px}
 .acta .cbtns{margin-top:0}
@@ -654,14 +700,14 @@ footer .logo .lgi{height:72px}footer .logo .lt{font-size:24px}
 </svg></div><canvas id="sp"></canvas>
   <div class="hint" id="hint"><i></i>Gerakkan kursor untuk mengarahkan obor · tahan klik untuk busur penuh</div><div class="vline"></div>
   <div class="wrap hc">
-    <span class="badge fa" style="--d:1.2s">BENGKEL LAS &amp; KONSTRUKSI</span>
-    <h1><span class="ln"><span style="--i:0">Sekali pasang,</span></span><span class="ln"><span class="or" style="--i:1">tahan</span></span><span class="ln"><span style="--i:2">bertahun-tahun.</span></span></h1>
-    <p class="fa" style="--d:2.1s">Pagar, kanopi, teralis, hingga konstruksi baja. Dikerjakan teliti oleh tenaga las berpengalaman, dari survei sampai pemasangan.</p>
+    <span class="badge fa" style="--d:1.2s">BENGKEL LAS BANTAR GEBANG</span>
+    <h1><span class="ln"><span style="--i:0">Pagar kokoh,</span></span><span class="ln"><span style="--i:1">kanopi rapi,</span></span><span class="ln"><span class="or" style="--i:2">tanpa biaya kejutan.</span></span></h1>
+    <p class="fa sub" style="--d:2.1s">Sekali pasang, tahan bertahun-tahun. Kami survei ke rumah Anda, beri penawaran yang jelas sebelum mulai, lalu kerjakan sampai rapi.</p>
     <div class="hbtn fa" style="--d:2.3s">
-      <a class="btn" data-wa="Halo Cipta Mandiri Tehnik, saya ingin konsultasi pekerjaan las.">Konsultasi Gratis</a>
-      <a class="btn ghost tel" href="tel:+62895387764779"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg>Telepon</a>
-      <a class="btn ghost" href="#layanan">Lihat Layanan</a>
+      <a class="btn" data-wa="Halo Cipta Mandiri Tehnik, saya ingin minta penawaran dan survei gratis.">Minta Penawaran Gratis</a>
+      <a class="btn ghost" href="#portofolio">Lihat Hasil Kerja</a>
     </div>
+    <ul class="htr fa" style="--d:2.4s"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Survei &amp; konsultasi gratis</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Garansi pengerjaan &amp; finishing cat</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Penawaran jelas, tanpa biaya tersembunyi</li></ul>
     <div class="hstats fa" style="--d:2.5s">
       <div><b data-count="100">0</b><small>Proyek Selesai</small></div>
       <div><b data-count="10">0</b><small>Tahun Pengalaman</small></div>
@@ -742,10 +788,13 @@ footer .logo .lgi{height:72px}footer .logo .lt{font-size:24px}
   <div class="hd"><span class="tag rv" style="justify-content:center;display:flex">Area Layanan</span></div>
   <h2 class="h2 rv">Melayani <em>Bekasi</em> dan Sekitarnya</h2>
   <p class="lead rv">Bengkel kami ada di Bantar Gebang. Klik nama wilayah Anda untuk menanyakan ketersediaan survei dan pemasangan lewat WhatsApp.</p>
-  <div class="agt"><b>Area Utama</b> · survei langsung di lokasi</div>
-  <div class="agr" id="area-core"></div>
-  <div class="agt"><b>Area Sekitar</b> · tanyakan dulu</div>
-  <div class="agr" id="area-near"></div>
+  <div class="apn rv">
+    <div class="rdr" aria-hidden="true"><svg id="rdr" viewBox="0 0 440 440"></svg></div>
+    <div class="apl">
+      <div class="apg"><h3><i class="dt"></i>Area utama</h3><p>Kami survei langsung ke lokasi Anda.</p><div class="alist" id="area-core"></div></div>
+      <div class="apg"><h3><i class="dt o"></i>Area sekitar</h3><p>Tanyakan dulu, kami cek jadwalnya.</p><div class="alist" id="area-near"></div></div>
+    </div>
+  </div>
   <div class="acta">
     <p>Wilayah Anda belum tercantum? Tidak masalah. Tanyakan saja, kami cek apakah bisa dijangkau.</p>
     <div class="cbtns"><a class="btn" data-wa="Halo Cipta Mandiri Tehnik, saya ingin menanyakan apakah area saya bisa dilayani.">Tanya Area Saya</a><a class="btn ghost tel" href="tel:+62895387764779"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg>Telepon</a></div>
@@ -1200,9 +1249,32 @@ pick(0,false);
 (()=>{
 const pin='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.5 7-12a7 7 0 10-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>';
 const A=CFG.area||{};
-const mk=(n,core)=>`<a class="chip${core?" core":""}" data-wa="Halo Cipta Mandiri Tehnik, saya di wilayah ${n}. Apakah bisa dilayani untuk survei dan pemasangan?">${pin}${n}</a>`;
-$("#area-core").innerHTML=(A.core||[]).map(n=>mk(n,1)).join("");
-$("#area-near").innerHTML=(A.near||[]).map(n=>mk(n,0)).join("");
+const chev='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>';
+const mk=(n,core,i)=>`<a class="ar" data-k="${core?"c":"n"}${i}" data-wa="Halo Cipta Mandiri Tehnik, saya di wilayah ${n}. Apakah bisa dilayani untuk survei dan pemasangan?"><span>${n}</span>${chev}</a>`;
+$("#area-core").innerHTML=(A.core||[]).map((n,i)=>mk(n,1,i)).join("");
+$("#area-near").innerHTML=(A.near||[]).map((n,i)=>mk(n,0,i)).join("");
+/* radar jangkauan: bengkel di tengah, area utama di cincin dalam, area sekitar di cincin luar */
+(()=>{
+const svg=$("#rdr");if(!svg)return;
+const C=220,R1=122,R2=186,core=A.core||[],near=A.near||[];
+const pt=(r,a)=>[(C+r*Math.cos(a)).toFixed(1),(C+r*Math.sin(a)).toFixed(1)];
+let h='<circle class="rg r0" cx="220" cy="220" r="74"/><circle class="rg r1" cx="220" cy="220" r="'+R1+'"/><circle class="rg r2" cx="220" cy="220" r="'+R2+'"/><circle class="pls" cx="220" cy="220" r="74"/>';
+let ln="",nd="";
+const place=(list,r,off,k,cls)=>list.forEach((n,i)=>{
+ const a=-Math.PI/2+off+i*2*Math.PI/list.length,[x,y]=pt(r,a);
+ ln+='<line data-k="'+k+i+'" x1="220" y1="220" x2="'+x+'" y2="'+y+'"/>';
+ nd+='<g class="nd '+cls+'" data-k="'+k+i+'" transform="translate('+x+' '+y+')"><circle class="ha" r="15"/><circle class="dt" r="'+(cls==="c"?5.5:4.5)+'"/></g>'});
+place(core,R1,Math.PI/core.length*0.0,"c","c");
+place(near,R2,Math.PI/near.length,"n","n");
+h+='<g class="lns">'+ln+'</g>'+nd+'<text class="ct1" x="220" y="206" text-anchor="middle">BENGKEL KAMI</text><text class="ct2" x="220" y="236" text-anchor="middle">BANTAR GEBANG</text>';
+svg.innerHTML=h;
+const t1=svg.querySelector(".ct1"),t2=svg.querySelector(".ct2");
+const names={};core.forEach((n,i)=>names["c"+i]=n);near.forEach((n,i)=>names["n"+i]=n);
+const on=k=>{svg.classList.add("hot");svg.querySelectorAll('[data-k="'+k+'"]').forEach(e=>e.classList.add("on"));t1.textContent=k[0]==="c"?"AREA UTAMA":"AREA SEKITAR";t2.textContent=names[k].toUpperCase()};
+const off=()=>{svg.classList.remove("hot");svg.querySelectorAll(".on").forEach(e=>e.classList.remove("on"));t1.textContent="BENGKEL KAMI";t2.textContent="BANTAR GEBANG"};
+document.querySelectorAll("#area .ar").forEach(a=>{const k=a.dataset.k;
+ a.addEventListener("mouseenter",()=>on(k));a.addEventListener("mouseleave",off);a.addEventListener("focus",()=>on(k));a.addEventListener("blur",off)});
+})();
 document.querySelectorAll("#area [data-wa]").forEach(a=>{a.href=waURL(a.dataset.wa);a.target="_blank";a.rel="noopener"});
 document.querySelectorAll("a.tel,#tlf").forEach(a=>a.href="tel:+"+CFG.wa);
 $("#ftel").textContent="Telepon: "+pretty;
